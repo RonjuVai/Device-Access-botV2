@@ -10,12 +10,7 @@
     {
       "src": "/webhook",
       "dest": "/api/bot.js",
-      "methods": ["GET", "POST", "OPTIONS"]
-    },
-    {
-      "src": "/",
-      "dest": "/api/bot.js",
-      "methods": ["GET"]
+      "methods": ["POST", "GET", "OPTIONS"]
     }
   ]
 }
