@@ -1,0 +1,15 @@
+{
+  "name": "telegram-device-bot-fixed",
+  "version": "1.0.0",
+  "description": "Fixed Telegram Bot for Device Access Links",
+  "main": "api/bot.js",
+  "scripts": {
+    "start": "node api/bot.js"
+  },
+  "dependencies": {
+    "telegraf": "^4.16.3"
+  },
+  "engines": {
+    "node": "22.x"
+  }
+}
